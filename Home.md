@@ -12,13 +12,13 @@ Class declaration does not occupy any memory, it only create a new data type.
 **example:-**  
 class home;    //define class  
   //declare class properties       
-   bit light;    
-   int fan ;    
-   logic door;    
+     bit light;    
+     int fan ;    
+     logic door;    
  //define class method(task/function)    
  task open_electricity();     
-  light=1;      
-   fan=1;    
+     light=1;      
+     fan=1;    
   endtask  
 endclass  
 
