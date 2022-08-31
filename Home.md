@@ -7,7 +7,20 @@ Class declaration does not occupy any memory, it only create a new data type.
  class your_class_name;  
  //Here : declare class properties  
  // Here : define class method (task and function)  
- endclass : your_class_name
+ endclass : your_class_name  
+
+**example:-**  
+class home;    //define class  
+  //declare class properties       
+   bit light;    
+   int fan ;    
+   logic door;    
+ //define class method(task/function)    
+ task open_electricity();     
+  light=1;      
+   fan=1;    
+  endtask  
+endclass
   
   
  
