@@ -20,7 +20,9 @@ class home;    //define class
   light=1;      
    fan=1;    
   endtask  
-endclass
+endclass  
+
+From above example home is class and light ,fan, door is properties of class(home) and open_electricity is method of class.
   
   
  
