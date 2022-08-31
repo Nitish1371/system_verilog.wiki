@@ -1,0 +1,14 @@
+# Class
+class is user define data type. class have a two member 1st one is data and 2nd one is sub-routine(function & task).  
+A data contains variable which referred as class '**Properties**'and sub-routine have task/function which referred as class '**Method**'.  
+functions and tasks that operate on data. Both properties and method are treated as **Members** of the class.  
+Class declaration does not occupy any memory, it only create a new data type.  
+  
+ **Class Formate:-**  
+ class your_class_name;  
+ //Here : declare class properties  
+ // Here : define class method (task and function)  
+ endclass : your_class_name
+  
+  
+ 
