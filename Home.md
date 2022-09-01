@@ -57,7 +57,7 @@ From above example home is class and light ,fan, door is properties of class(hom
  **creating an object :-**  
  
  exmple-  
-  In below exmple we create home_1 variable to hold an oblect handle and at this step there is no object is created so initial value of home_1    
+  In below exmple we create home_1 variable to hold an oblect handle and at this step there is no object is created so initial value of home_1   
   is null. Then home_1 is created as object with help of new() function then home_1 have a memory.  
 
    class home;    //define class    
