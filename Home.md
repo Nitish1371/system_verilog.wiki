@@ -125,7 +125,7 @@ To refer to class properties or methods of the current class instance, this keyw
        end
      endmodule  
 
-From above example we can see that,fan & light is parent as well as child class properties but use of this keyword we access the child class properties so the output of the above example is **value of light =1, fan =1**.  
+From above example we can see that,fan & light is parent as well as child class properties but using of this keyword we access the child class properties so the output of the above example is **value of light =1, fan =1**.  
 
 ## super keyword :-  
 
@@ -156,7 +156,9 @@ The super keyword is used in a child or derived class to refer to class members 
           b_1.print();         //access class method print
          $display("result = %0d",b_1result);
         end
-      endmodule
+      endmodule  
+
+From above example we can see that delay is parent as well as child class properties but using super keyword we access the parent class properties and output of above example is **result = 5**
 
 
  
