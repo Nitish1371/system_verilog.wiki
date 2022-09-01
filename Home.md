@@ -123,7 +123,10 @@ To refer to class properties or methods of the current class instance, this keyw
           home home_1 = new(1,1);
           $display("Value of light = %0h, fan = %0h",home_1.light,home_1.fan);
        end
-     endmodule
+     endmodule  
+
+From above example we can see that,fan & light is parent as well as child class properties but use of this keyword we access the child class properties so the output of the above example is **value of light =1, fan =1**.  
+
  
 
 
