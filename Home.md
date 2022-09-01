@@ -54,6 +54,26 @@ From above example home is class and light ,fan, door is properties of class(hom
  for 1 step-  
  step 1- handle and create object -> home home_1 =new();  
 
+ **creating an object :-**  
+ 
+ exmple-  
+  In below exmple we create obj_1 variable to hold an oblect handle and at this step there is no object is created so initial value of obj_1  
+  is null. Then obj_1 is created as object with help of new() function then obj_1 have a memory.  
+
+   class object;  
+      logic data=1;  
+    function void print();  
+      $display("data=%0d",data);  
+    endfunction  
+   endclass  
+  module object_ex;  
+     initial begin  
+      object obj_1;  
+      obj_1=new();  
+   end  
+  endmodule  
+
+
  
 
  
