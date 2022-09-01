@@ -7,10 +7,10 @@ we can define a class in system-verilog inside a program ,module,package,or outs
 
 
  **Class declaration Formate:-**  
- class your_class_name;  
+ class class_name;  
  //Here : declare class properties  
  // Here : define class method (task and function)  
- endclass : your_class_name  
+ endclass : class_name  
 
 **example:-**  
 
