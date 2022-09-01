@@ -135,6 +135,29 @@ The super keyword is used in a child or derived class to refer to class members 
 
      super.<base_class_member>;      // It has to be used in derived class
  
+**example**  
+
+
+       class a;  
+         int delay=5;  
+       endclass  
+   
+     class b extends a;
+         int result;
+         int delay=10;
+       function void  print();
+           result = super.delay;
+       endfunction
+      endclass
+
+      module super_ex;
+        initial begin
+          b b_1 = new();
+          b_1.print();
+         $display("result = %0d",b_1result);
+        end
+      endmodule
+
 
  
 
