@@ -2,7 +2,7 @@
 class is user define data type. class have a two member 1st one is data and 2nd one is sub-routine(function & task).  
 A data contains variable which referred as class '**Properties**'and sub-routine have task/function which referred as class '**Method**'. functions and tasks that operate on data. Both properties and method are treated as **Members** of the class.  
 Class declaration does not occupy any memory, it only create a new data type.  
-we can define a class in system-verilog inside a program ,module,package,or outside of any of any of these.
+we can define a class in system-verilog inside a program ,module,package,or outside of any of these.
 
 
 
