@@ -79,15 +79,15 @@ Then home_1 is created as object with help of new() function then home_1 have a 
       task open_electricity();  
          light=1;  
          fan=1;  
-     endtask  
-   endclass  
-
-   module check_electricity;  
-      initial begin  
-        home home_1;   //creating handle  
-        home_1=new();   //Creating Object for the Handle  
-      end  
-    endmodule 
+      endtask  
+     endclass  
+   
+    module check_electricity;  
+       initial begin  
+         home home_1;   //creating handle  
+         home_1=new();   //Creating Object for the Handle  
+       end  
+     endmodule 
 
 **Accessing class properties and methods :-**  
 With the help of ' **.** ' to access class properties and method .Class properties and methods can be accessed by using object names followed by property or method name.  
