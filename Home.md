@@ -127,6 +127,15 @@ To refer to class properties or methods of the current class instance, this keyw
 
 From above example we can see that,fan & light is parent as well as child class properties but use of this keyword we access the child class properties so the output of the above example is **value of light =1, fan =1**.  
 
+## super keyword :-  
+
+The super keyword is used in a child or derived class to refer to class members of base class.Parent class members are overridden by its derived class on access by child class handle if both class members have the same name for class properties and methods. To refer to base class members in such a context, the super keyword is useful.  
+
+**syntax :-**  
+
+     super.<base_class_member>;      // It has to be used in derived class
+ 
+
  
 
 
