@@ -98,8 +98,7 @@ With the help of ' **.** ' to access class properties and method .Class properti
      home_1.open_electricity    //access the class method  
 
 ## Class constructor :-  
-The new function is called as class constructor.On calling the new method it allocates the memory and returns the address to the class handle.  
-contructing an object allocate the space in the memory needed to hold the properties of an object.  
+The new function is called as class constructor.On calling the new method it allocates the memory and returns the address to the class handle.contructing an object allocate the space in the memory needed to hold the properties of an object.  
 
 ## this keyword :-
 
