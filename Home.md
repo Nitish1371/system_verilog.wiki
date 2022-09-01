@@ -100,6 +100,8 @@ With the help of ' **.** ' to access class properties and method .Class properti
 ## Class constructor :-  
 The new function is called as class constructor.On calling the new method it allocates the memory and returns the address to the class handle.contructing an object allocate the space in the memory needed to hold the properties of an object.  
 
-## this keyword :-
+## this keyword :-  
+
+To refer to class properties or methods of the current class instance, this keyword is used. In simple terms, this keyword is a handle of the current class object. It shall be used only in non-static class methods.The this keyword resolves the ambiguity of a compiler when class properties and arguments passed to class methods are the same.
 
 
