@@ -76,7 +76,18 @@ module check_electricity;
   home home_1;    //creating handle    
   home_1=new();    //Creating Object for the Handle    
  end   
-endmodule
+endmodule  
+
+ **Accessing class properties and methods :-**  
+ 
+ With the help of ' **.** ' to access class properties and method .Class properties and methods can be accessed by using object names followed by property or method name.  
+
+     home_1.light=1;  // access the class propertie  
+
+     home_1.open_electricity    //access the class method
+ 
+
+
    
     
 
