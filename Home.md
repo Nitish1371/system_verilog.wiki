@@ -30,7 +30,7 @@ From above example home is class and light ,fan, door is properties of class(hom
   
   ## class handle & object:-
 
-  **class handle:-**  
+  **Class Instance / handle:-**  
   
   As we know the class is a data type, Declaring class type variable is similar to declaring other variables.  
   A class variable such as home_1 below is only a name by which that object is know. it can hold the handle to an object of class home,  
@@ -38,6 +38,22 @@ From above example home is class and light ,fan, door is properties of class(hom
  
     home home_1  
   the above statement shows the declaration of variable home_1 with the class home.
-  In other words, variable home_1 can contain a handle to an instance of the class home.
-   
+  In other words, variable home_1 can contain a handle to an instance of the class home.  
+
+**class object :-**  
+
+  A class defines a data type. An object is an instance of that class. An object is used by first declaring a variable of that class type (that holds 
+  an object handle) and then creating an object of that class (using the new function) and assigning it to the variable.  
+
+     home_1=new();  
+ the above statement will create an object and assign its handle to home_1.  
+ we can create a object in either 2 step or 1 step also.  
+ for 2 step -  
+ step -1 declare handle -> home home_1;  
+ step -2 create object -> home= new();   
+ for 1 step-  
+ step 1- handle and create object -> home home_1 =new();  
+
+ 
+
  
