@@ -6,24 +6,27 @@ we can define a class in system-verilog inside a program ,module,package,or outs
 
 **Class declaration syntax:-**  
 
-`class class_name;  
-   //Here : declare class properties  
-   // Here : define class method (task and function)  
-endclass : class_name`  
+     class class_name;   
+      //Here : declare class properties  
+       // Here : define class method (task and function)    
+    endclass : class_name    
 
 **example:-**  
 
-`class home;    //define class  
-  //declare class properties       
-     bit light;    
-     int fan ;    
-     logic door;    
- //define class method(task/function)    
- task open_electricity();     
-     light=1;      
-     fan=1;    
-  endtask  
-endclass`  
+
+    class home;    //define class  
+
+      //declare class properties       
+       bit light;    
+       int fan ;    
+       logic door;    
+
+    //define class method(task/function)    
+    task open_electricity();     
+       light=1;      
+       fan=1;    
+     endtask  
+   endclass  
 
 From above example home is class and light ,fan, door is properties of class(home) and open_electricity is method of class.
   
@@ -55,7 +58,7 @@ The above statement will create an object and assign its handle to home_1. We ca
 Step -1 declare handle -> home home_1;  
 Step -2 create object -> home= new();   
 
-**for 1 step creation :-**
+**for 1 step creation :-**  
 step 1- handle and create object -> home home_1 =new();  
 
 **creating an object :-**  
@@ -64,26 +67,27 @@ step 1- handle and create object -> home home_1 =new();
 In below example we create home_1 variable to hold an oblect handle and at this step there is no object is created so initial value of home_1 is null.  
 Then home_1 is created as object with help of new() function then home_1 have a memory.  
 
-`class home;   //define class  
-   
-   //declare class properties  
-   bit light;  
-   int fan;  
-   logic door;    
-   
-   //define class method(task/function)  
-   task open_electricity();  
-      light=1;  
-      fan=1;  
-   endtask  
-endclass  
 
-module check_electricity;  
-   initial begin  
-      home home_1;   //creating handle  
-      home_1=new();   //Creating Object for the Handle  
-   end  
-endmodule`  
+    class home;   //define class  
+   
+      //declare class properties  
+       bit light;  
+       int fan;  
+       logic door;    
+   
+      //define class method(task/function)  
+      task open_electricity();  
+         light=1;  
+         fan=1;  
+     endtask  
+   endclass  
+
+   module check_electricity;  
+      initial begin  
+        home home_1;   //creating handle  
+        home_1=new();   //Creating Object for the Handle  
+      end  
+    endmodule 
 
 **Accessing class properties and methods :-**  
 With the help of ' **.** ' to access class properties and method .Class properties and methods can be accessed by using object names followed by property or method name.  
