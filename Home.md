@@ -57,21 +57,29 @@ From above example home is class and light ,fan, door is properties of class(hom
  **creating an object :-**  
  
  exmple-  
-  In below exmple we create obj_1 variable to hold an oblect handle and at this step there is no object is created so initial value of obj_1  
-  is null. Then obj_1 is created as object with help of new() function then obj_1 have a memory.  
+  In below exmple we create home_1 variable to hold an oblect handle and at this step there is no object is created so initial value of home_1    
+  is null. Then home_1 is created as object with help of new() function then home_1 have a memory.  
 
-   class object;  
-      logic data=1;  
-    function void print();  
-      $display("data=%0d",data);  
-    endfunction  
-   endclass  
-  module object_ex;  
-     initial begin  
-      object obj_1;  
-      obj_1=new();  
-   end  
-  endmodule  
+   class home;    //define class    
+  //declare class properties       
+     bit light;    
+     int fan ;    
+     logic door;    
+ //define class method(task/function)    
+ task open_electricity();     
+     light=1;      
+     fan=1;    
+  endtask  
+endclass  
+module check_electricity;  
+ initial begin  
+  home home_1;    //creating handle    
+  home_1=new();    //Creating Object for the Handle    
+ end   
+endmodule
+   
+    
+
 
 
  
