@@ -90,6 +90,7 @@ Then home_1 is created as object with help of new() function then home_1 have a 
      endmodule 
 
 **Accessing class properties and methods :-**  
+
 With the help of ' **.** ' to access class properties and method .Class properties and methods can be accessed by using object names followed by property or method name.  
 
      home_1.light=1;  // access the class propertie  
