@@ -26,7 +26,7 @@ we can define a class in system-verilog inside a program ,module,package,or outs
        light=1;      
        fan=1;    
      endtask  
-   endclass  
+    endclass  
 
 From above example home is class and light ,fan, door is properties of class(home) and open_electricity is method of class.
   
@@ -165,7 +165,20 @@ From above example we can see that delay is parent as well as child class proper
 An extern method provides a facility for class methods to define them outside of the class body.If the method definition is lengthy (many lines of code inside a method), the extern method provides better readability and cleaner implementation of the class.  
 An extern keyword is used for method declaration and a class name with a scope resolution operator is used for method definition.   
   1-Method definition and declaration should have the same number of argument lists, data types, and argument names.  
-  2-For the extern function return type should be the same if used
+  2-For the extern function return type should be the same if used  
+
+**syntax:-**  
+
+     //method declaration - extern indicates out-of-body declaration
+     
+     extern function <function_name>;
+     extern task <task_name>;  
+    
+     //method implementation outside class body using  scope resolution operator  
+
+     function <class_name>::<function_name>;
+     task <class_name>::<task_name>;
+      
  
 
 
