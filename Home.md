@@ -108,6 +108,10 @@ The new function is called as class constructor.On calling the new method it all
 
 To refer to class properties or methods of the current class instance, this keyword is used. In simple terms, this keyword is a handle of the current class object. It shall be used only in non-static class methods.The this keyword resolves the ambiguity of a compiler when class properties and arguments passed to class methods are the same.If parent class properties and child class properties is same then use of this keyword we access the child class properties.  
 
+**syntax:-**  
+
+     this.<base_class_member>;      // It has to be used in derived class  
+
 **example :-**  
 
 
