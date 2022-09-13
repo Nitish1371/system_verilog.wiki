@@ -19,7 +19,7 @@ we can define a class in system-verilog inside a program ,module,package,or outs
       //declare class properties       
        bit light;    
        int fan ;    
-       logic door;    
+         
 
     //define class method(task/function)    
     task open_electricity();     
@@ -73,7 +73,7 @@ Then home_1 is created as object with help of new() function then home_1 have a 
       //declare class properties  
        bit light;  
        int fan;  
-       logic door;    
+         
    
       //define class method(task/function)  
       task open_electricity();  
