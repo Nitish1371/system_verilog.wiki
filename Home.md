@@ -97,9 +97,8 @@ With the help of ' **.** ' to access class properties and method .Class properti
 
      home_1.open_electricity    //access the class method  
 
-**GitHub lab code** :https://github.com/Nitish1371/oops/blob/main/class/class.sv  
-
-**GitHub lab output** :https://github.com/Nitish1371/oops/blob/main/class/class_op.log
+**GitHub lab code** 
+**GitHub lab output** 
 
 ## Class constructor :-  
 The new function is called as class constructor.On calling the new method it allocates the memory and returns the address to the class handle.contructing an object allocate the space in the memory needed to hold the properties of an object.  
@@ -135,11 +134,12 @@ To refer to class properties or methods of the current class instance, this keyw
 
 From above example we can see that,fan & light is parent as well as child class properties but using of this keyword we access the child class properties. 
 
-GitHub lab code :-https://github.com/Nitish1371/oops/blob/main/this/this.sv  
-GitHub lab output :-https://github.com/Nitish1371/oops/blob/main/this/this_op.log
+GitHub lab code  
+GitHub lab output 
+
 ## super keyword :-  
 
-The super keyword is used in a child or derived class to refer to class members of base class.Parent class members are overridden by its derived class on access by child class handle if both class members have the same name for class properties and methods. To refer to base class members in such a context, the super keyword is useful.  
+The super keyword is used in a child or derived class to refer to class members of parent class.If the method of the parent class is overridden in the child class, then using the ‘super’ keyword parent class method can be accessed from the child class if both class members have the same name for class properties and methods.   
 
 **syntax :-**  
 
