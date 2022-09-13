@@ -99,7 +99,7 @@ With the help of ' **.** ' to access class properties and method .Class properti
 
 **GitHub lab code** :https://github.com/Nitish1371/oops/blob/main/class/class.sv  
 
-**GitHub lab output** :https://github.com/Nitish1371/oops/blob/main/class/class_op.log  
+**GitHub lab output** :https://github.com/Nitish1371/oops/blob/main/class/class_op.log 
 
 ## Class constructor :-  
 The new function is called as class constructor.On calling the new method it allocates the memory and returns the address to the class handle.contructing an object allocate the space in the memory needed to hold the properties of an object.  
