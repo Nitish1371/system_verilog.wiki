@@ -18,14 +18,15 @@ we can define a class in system-verilog inside a program ,module,package,or outs
 
       //declare class properties       
        bit light;    
-       int fan ;    
+       int fan ;
+       string switch;    
          
 
     //define class method(task/function)    
     task open_electricity();     
-       light=1;      
-       fan=1;    
-     endtask  
+       switch = "ON"
+       $display("switch is %s so electricity is open",switch);
+       endtask  
     endclass  
 
 From above example home is class and light ,fan, door is properties of class(home) and open_electricity is method of class.
@@ -77,8 +78,8 @@ Then home_1 is created as object with help of new() function then home_1 have a 
    
       //define class method(task/function)  
       task open_electricity();  
-         light=1;  
-         fan=1;  
+        switch = "ON"
+        $display("switch is %s so electricity is open",switch);  
       endtask  
      endclass  
    
