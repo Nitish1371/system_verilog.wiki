@@ -9,9 +9,9 @@ we can define a class in system-verilog inside a program ,module,package,or outs
      class class_name;   
       //Here : declare class properties  
        // Here : define class method (task and function)    
-    endclass : class_name    
+    endclass     
 
-**example:-**  
+**snippet**  
 
 
     class home;    //define class  
@@ -29,20 +29,20 @@ we can define a class in system-verilog inside a program ,module,package,or outs
        endtask  
     endclass  
 
-From above example home is class and light ,fan, door is properties of class(home) and open_electricity is method of class.
+From above code home is class and light ,fan, door is properties of class(home) and open_electricity is method of class.
   
 ## class handle & object:-
 
 **Class Instance / handle:-**  
   
 As we know the class is a data type, Declaring class type variable is similar to declaring other variables.  
-A class variable such as home_1 below is only a name by which that object is know. it can hold the handle to an object of class home, but until assigned with something it is always null . At this point, the class object does not exist yet 
+A class variable such as h1 below is only a name by which that object is know. it can hold the handle to an object of class home, but until assigned with something it is always null . At this point, the class object does not exist yet 
 
 **syntax**
 
-`home home_1`  
+`home h1`  
 
-The above statement shows the declaration of variable home_1 with the class home. In other words, variable home_1 can contain a handle to an instance of the class home.  
+The above statement shows the declaration of variable h1 with the class home. In other words, variable h1 can contain a handle to an instance of the class home.  
 
 **class object :-**  
 
@@ -51,44 +51,16 @@ A class defines a data type. An object is an instance of that class. An object i
 
 **syntax**
 
-`home_1=new();`
+`h1=new();`
   
-The above statement will create an object and assign its handle to home_1. We can create a object in either 2 step or 1 step also.  
+The above statement will create an object and assign its handle to h1. We can create a object in either 2 step or 1 step also.  
  
 **for 2 step creation :-**  
-Step -1 declare handle -> home home_1;  
-Step -2 create object -> home= new();   
+Step -1 declare handle -> home h1;  
+Step -2 create object -> h1= new();   
 
 **for 1 step creation :-**  
-step 1- handle and create object -> home home_1 =new();  
-
-**creating an object :-**  
- 
-**example:-**  
-In below example we create home_1 variable to hold an oblect handle and at this step there is no object is created so initial value of home_1 is null.  
-Then home_1 is created as object with help of new() function then home_1 have a memory.  
-
-
-    class home;   //define class  
-   
-      //declare class properties  
-       bit light;  
-       int fan;  
-         
-   
-      //define class method(task/function)  
-      task open_electricity();  
-        switch = "ON"
-        $display("switch is %s so electricity is open",switch);  
-      endtask  
-     endclass  
-   
-    module check_electricity;  
-       initial begin  
-         home home_1;   //creating handle  
-         home_1=new();   //Creating Object for the Handle  
-       end  
-     endmodule 
+step 1- handle and create object -> home h1 =new(); 
 
 **Accessing class properties and methods :-**  
 
