@@ -62,6 +62,10 @@ Step -2 create object -> h1= new();
 **for 1 step creation :-**  
 step 1- handle and create object -> home h1 =new(); 
 
+**Class constructor :-**  
+  
+The new function is called as class constructor.On calling the new method it allocates the memory and returns the address to the class handle.contructing an object allocate the space in the memory needed to hold the properties of an object.
+
 **Accessing class properties and methods :-**  
 
 With the help of ' **.** ' to access class properties and method .Class properties and methods can be accessed by using object names followed by property or method name.  
@@ -73,8 +77,7 @@ With the help of ' **.** ' to access class properties and method .Class properti
 **GitHub lab code** 
 **GitHub lab output** 
 
-## Class constructor :-  
-The new function is called as class constructor.On calling the new method it allocates the memory and returns the address to the class handle.contructing an object allocate the space in the memory needed to hold the properties of an object.  
+  
 
 ## this keyword :-  
 
