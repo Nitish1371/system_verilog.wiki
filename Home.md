@@ -118,30 +118,34 @@ The super keyword is used in a child or derived class to refer to class members 
 
      super.<base_class_member>;      // It has to be used in derived class
  
-**example**  
+**snippet**  
 
+       class base_class;
+         string fan,switch;
+ 
+         function void display();
+          switch="ON";
+          $write("switch is %s " ,switch);
+         endfunction
+       endclass
 
-       class a;    // parent class
-         int delay=5;  
-       endclass  
-   
-     class b extends a;   //class a inherit with class b
-         int result;
-         int delay=10;
-       function void  print();
-           result = super.delay;    //super keyword is use to access the parent properties
-       endfunction
+       class sub_class extends base_class;
+        string fan="ON";
+        function void display();
+        super.display;
+         $display(" that's why fan is %s " ,fan);
+       endfunction 
       endclass
 
-      module super_ex;
-        initial begin
-          b b_1 = new();      // class handle & object declaration
-          b_1.print();         //access class method print
-         $display("result = %0d",b_1result);
-        end
-      endmodule  
+      sub_class s1;
 
-From above example we can see that delay is parent as well as child class properties but using super keyword we access the parent class properties and output of above example is **result = 5**
+     module super_ex;
+      initial begin
+       s1 =new();
+      s1.display;
+      end
+    endmodule
+
 
 ## extern keyword :-  
 
