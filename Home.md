@@ -36,7 +36,7 @@ From above code home is class and light ,fan, door is properties of class(home) 
 **Class Instance / handle:-**  
   
 As we know the class is a data type, Declaring class type variable is similar to declaring other variables.  
-A class variable such as h1 below is only a name by which that object is know. it can hold the handle to an object of class home, but until assigned with something it is always null . At this point, the class object does not exist yet 
+A class variable such as h1 below is only a name by which that object is know. it can hold the handle to an object of class home, but until assigned with class constructor (new function) it is always null . At this point, the class object does not exist yet 
 
 **syntax**
 
@@ -44,6 +44,33 @@ A class variable such as h1 below is only a name by which that object is know. i
 
 The above statement shows the declaration of variable h1 with the class home. In other words, variable h1 can contain a handle to an instance of the class home.  
 
+ **snippet**  
+   
+     class home;    //define class
+   
+     //declare class properties
+      bit light;
+      int fan ;
+      string switch;
+  
+      //define class method(task/function)
+       task open_electricity();
+        switch = "ON";
+        $display("switch is %s so electricity is open",switch);
+        endtask
+     endclass
+ 
+     module tb;
+     home h1;
+     initial begin
+      if (h1==null)
+      $display("object is empty");
+      else
+        $display("object is not empty");
+      end
+     endmodule
+ 
+ On above snippet code h1 is handle of class home and check it this handle is empty or not.
 **class object :-**  
 
 A class defines a data type. An object is an instance of that class. An object is used by first declaring a variable of that class type  
@@ -61,6 +88,8 @@ Step -2 create object -> h1= new();
 
 **for 1 step creation :-**  
 step 1- handle and create object -> home h1 =new(); 
+
+
 
 **Class constructor :-**  
   
