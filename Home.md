@@ -70,7 +70,8 @@ The above statement shows the declaration of variable h1 with the class home. In
       end
      endmodule
  
- On above snippet code h1 is handle of class home and check it this handle is empty or not.
+ On above snippet code h1 is handle of class home and check it this handle is empty or not.  
+
 **class object :-**  
 
 A class defines a data type. An object is an instance of that class. An object is used by first declaring a variable of that class type  
@@ -89,11 +90,41 @@ Step -2 create object -> h1= new();
 **for 1 step creation :-**  
 step 1- handle and create object -> home h1 =new(); 
 
-
-
 **Class constructor :-**  
   
-The new function is called as class constructor.On calling the new method it allocates the memory and returns the address to the class handle.contructing an object allocate the space in the memory needed to hold the properties of an object.
+The new() function is called as class constructor .On calling the new() it allocates the memory and returns the address to the class handle.contructing an object allocate the space in the memory needed to hold the properties of an object.  
+
+**syntax :-**  
+           
+`<class_handle_name> = new();`
+
+ 
+**snippet**  
+ 
+      class home;    //define class
+  
+      //declare class properties
+       bit light;
+       int fan ;
+       string switch;
+  
+      //define class method(task/function)
+      task open_electricity();
+       switch = "ON";
+       $display("switch is %s so electricity is open",switch);
+      endtask
+     endclass
+ 
+    module tb;
+    home h1;
+    initial begin
+      h1=new();
+        if (h1==null)
+        $display("object is empty");
+        else
+          $display("object is not empty");
+      end
+    endmodule  
 
 **Accessing class properties and methods :-**  
 
@@ -102,6 +133,35 @@ With the help of ' **.** ' to access class properties and method .Class properti
      home_1.light=1;  // access the class propertie  
 
      home_1.open_electricity    //access the class method  
+
+**snippet:-**  
+
+     class home;   //define class
+  
+      //declare class properties
+      bit light;
+      int fan;
+      string switch;
+ 
+      //define class method(task/function)
+      task open_electricity();
+       switch = "ON";
+       $display("switch is %0s so electricity is open",switch);
+      endtask
+     endclass
+ 
+     module check_electricity;
+     initial begin
+       home h1;   //creating handle
+       h1=new();   //Creating Object for the Handle
+       h1.light=1;   // access the properties
+       h1.fan=1;
+       h1.open_electricity;  //access the method
+       $display("light is %0d(ON) and fan is also %0d(ON)",h1.light,h1.fan);
+      end
+     endmodule
+
+On above code home is class .They have properties and method. then here create a handle h1 for class home and the create a object using new() function the access the class properties by h1.light and h1.fan and access the class method by h1.display   
 
 **GitHub lab code** 
 **GitHub lab output** 
