@@ -170,7 +170,7 @@ On above code home is class .They have properties and method. then here create a
 
 ## this keyword :-  
 
-To refer to class properties or methods of the current class instance, this keyword is used. In simple terms, this keyword is a handle of the current class object. It shall be used only in non-static class methods.The this keyword resolves the ambiguity of a compiler when class properties and arguments passed to class methods are the same.  
+To refer to class properties or methods of the current class instance, this keyword is used. In simple terms, this keyword is a handle of the current class object. It shall be used only in non-static class methods .The this keyword resolves the ambiguity of a compiler when class properties and arguments passed to class methods are the same.  
 
 **syntax:-**  
 
@@ -179,25 +179,32 @@ To refer to class properties or methods of the current class instance, this keyw
 **snnipet :-**  
 
 
-    class home;
-     bit light;
-     int fan;
+     class base_class;
   
-      function new (bit light, int fan);
-        this.fan = fan;
-        this.light =light;
-      endfunction
+      string fan ="OFF" ; //
+      string switch="OFF"; //
+  
+     function void open_electricity();
+       string fan="ON";
+       string switch="ON";
+       this.fan=fan;
+       this.switch=switch;
+       $display("Inside class method :- switch is %0s that's why fan is %0s",switch,fan);
+     endfunction
  
-     endclass
+    endclass
  
-     module class_example;
+     module check_electricity;
+       base_class b1;
        initial begin
-          home home_1 = new(1,1);
-          $display("Value of light = %0h, fan = %0h",home_1.light,home_1.fan);
-       end
-     endmodule  
+       b1=new();
+       b1.open_electricity;
+       $display("Outside class :- switch is %0s that's why fan is %s",b1.switch,b1.fan);
+      end
+     endmodule
 
-From above example we can see that,fan & light is parent as well as child class properties but using of this keyword we access the child class properties. 
+
+From above example we can see that,fan & light is  as well as child class properties but using of this keyword we access the child class properties. 
 
 GitHub lab code  
 GitHub lab output 
