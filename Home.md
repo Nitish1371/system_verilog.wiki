@@ -220,30 +220,30 @@ The super keyword is used in a child or derived class to refer to class members 
 **snippet**  
 
        class base_class;
-         string fan,switch;
+        string fan,switch;
  
-         function void display();
-          switch="ON";
-          $write("switch is %s " ,switch);
-         endfunction
+        function void display();
+         switch="ON";
+         $write("switch is %s " ,switch);
+        endfunction
        endclass
 
        class sub_class extends base_class;
         string fan="ON";
         function void display();
-        super.display;
+         super.display;
          $display(" that's why fan is %s " ,fan);
-       endfunction 
-      endclass
+        endfunction 
+       endclass
 
-      sub_class s1;
+       sub_class s1;
 
-     module super_ex;
+      module super_ex;
       initial begin
        s1 =new();
-      s1.display;
+       s1.display;
       end
-    endmodule
+     endmodule
 
 
 ## extern keyword :-  
@@ -265,6 +265,28 @@ An extern keyword is used for method declaration and a class name with a scope r
      function <class_name>::<function_name>;
      task <class_name>::<task_name>;
       
+
+**snippet :-**  
+
+       class home;
+        string switch;
+        string fan = "OFF";
+        extern function void display();
+       endclass
+ 
+       function void home::display();
+        string switch="OFF";
+        $display("The switch is %0s that's why fan is %0s",fan,switch);
+       endfunction
+ 
+       module extern_example;
+        home h;
+        initial begin
+         h=new();
+         h.display;
+        end
+       endmodule
+
  
 
 
