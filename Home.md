@@ -28,7 +28,9 @@ we can define a class in system-verilog inside a module or outside of module.
        endtask  
     endclass  
 
-From above code home is class and light ,fan, switch is properties of class(home) and open_electricity is method of class.
+From above code home is class and light ,fan, switch is properties of class(home) and open_electricity is method of class.  
+
+
   
 ## class handle & object:-
 
@@ -70,6 +72,10 @@ The above statement shows the declaration of variable h1 with the class home. In
      endmodule
  
  On above snippet code h1 is handle of class home and check it this handle is empty or not.  
+ 
+**output :** 
+![handle drawio](https://user-images.githubusercontent.com/110447489/191323684-3f4d5f39-6e25-4b14-a908-a4835c7eb5d1.png)
+  
 
 **class object :-**  
 
@@ -125,6 +131,9 @@ The new() function is called as class constructor .On calling the new() it alloc
       end
     endmodule  
 
+**output :**
+![object drawio](https://user-images.githubusercontent.com/110447489/191323861-3242c6ba-67d4-4191-9920-95e71cd68c9d.png)
+
 **Accessing class properties and methods :-**  
 
 With the help of ' **.** ' to access class properties and method .Class properties and methods can be accessed by using object names followed by property or method name.  
@@ -161,6 +170,10 @@ With the help of ' **.** ' to access class properties and method .Class properti
      endmodule
 
 On above code home is class .They have properties and method. then here create a handle h1 for class home and the create a object using new() function the access the class properties by h1.light and h1.fan and access the class method by h1.display   
+
+**output :** 
+![class drawio](https://user-images.githubusercontent.com/110447489/191324000-ec49b094-7c12-47d0-8d89-c79d5372f1eb.png)
+
 
 **GitHub lab code** 
 **GitHub lab output** 
@@ -205,6 +218,10 @@ The this keyword resolves the ambiguity of a compiler when class properties and 
 
 From above example we can see that, fan & switch is class properties and argument of function is same and we assign fan to fan but using this keyword it is differentiate. 
 
+**output :**  
+![this drawio](https://user-images.githubusercontent.com/110447489/191324233-30b9bf40-2a32-455d-b728-aa77b804a1e8.png)
+
+
 GitHub lab code  
 GitHub lab output 
 
@@ -243,6 +260,9 @@ The super keyword is used in a child or derived class to refer to class members 
        s1.display;
       end
      endmodule
+
+**output :** 
+![super drawio](https://user-images.githubusercontent.com/110447489/191324425-a5e4894b-f6e1-43d7-ad33-8e5f7f8ed61b.png)
 
 
 ## extern keyword :-  
@@ -284,7 +304,11 @@ An extern keyword is used for method declaration and a class name with a scope r
          h=new();
          h.display;
         end
-       endmodule
+       endmodule 
+
+**output :**
+![extern drawio](https://user-images.githubusercontent.com/110447489/191324515-bc9c8c77-fe5a-40a0-ace0-83e8cf433fa2.png)
+
 
  
 
