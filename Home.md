@@ -74,6 +74,8 @@ The above statement shows the declaration of variable h1 with the class home. In
  On above snippet code h1 is handle of class home and check it this handle is empty or not.  
  
 **output :** 
+
+
 ![handle drawio](https://user-images.githubusercontent.com/110447489/191323684-3f4d5f39-6e25-4b14-a908-a4835c7eb5d1.png)
   
 
@@ -131,7 +133,9 @@ The new() function is called as class constructor .On calling the new() it alloc
       end
     endmodule  
 
-**output :**
+**output :**  
+
+
 ![object drawio](https://user-images.githubusercontent.com/110447489/191323861-3242c6ba-67d4-4191-9920-95e71cd68c9d.png)
 
 **Accessing class properties and methods :-**  
@@ -171,7 +175,9 @@ With the help of ' **.** ' to access class properties and method .Class properti
 
 On above code home is class .They have properties and method. then here create a handle h1 for class home and the create a object using new() function the access the class properties by h1.light and h1.fan and access the class method by h1.display   
 
-**output :** 
+**output :**  
+
+ 
 ![class drawio](https://user-images.githubusercontent.com/110447489/191324000-ec49b094-7c12-47d0-8d89-c79d5372f1eb.png)
 
 
@@ -219,11 +225,47 @@ The this keyword resolves the ambiguity of a compiler when class properties and 
 From above example we can see that, fan & switch is class properties and argument of function is same and we assign fan to fan but using this keyword it is differentiate. 
 
 **output :**  
+
+  
 ![this drawio](https://user-images.githubusercontent.com/110447489/191324233-30b9bf40-2a32-455d-b728-aa77b804a1e8.png)
 
 
 GitHub lab code  
 GitHub lab output 
+
+**what happned if do not use the this keyword:-**  
+
+**snippet :**  
+
+       class base_class;      //define class
+  
+         string fan ="OFF" ; //define class properties
+         string switch="OFF"; //
+ 
+         function void open_electricity();
+          string fan="ON";
+          string switch="ON";
+          fan=fan;
+          switch=switch;
+          $display("Inside class method :- switch is %0s that's why fan is %0s",switch,fan);
+        endfunction
+ 
+      endclass
+ 
+      module check_electricity;
+      base_class b1;
+ 
+      initial begin
+       b1=new();
+       b1.open_electricity;
+       $display("Outside class :- switch is %0s that's why fan is %s",b1.switch,b1.fan);
+      end
+ 
+     endmodule
+
+**output :**  
+
+![without_this drawio](https://user-images.githubusercontent.com/110447489/191326084-86f844d7-5003-4802-97b2-83132adc6bbc.png)
 
 ## super keyword :-  
 
@@ -261,7 +303,9 @@ The super keyword is used in a child or derived class to refer to class members 
       end
      endmodule
 
-**output :** 
+**output :**   
+
+
 ![super drawio](https://user-images.githubusercontent.com/110447489/191324425-a5e4894b-f6e1-43d7-ad33-8e5f7f8ed61b.png)
 
 
@@ -306,8 +350,10 @@ An extern keyword is used for method declaration and a class name with a scope r
         end
        endmodule 
 
-**output :**
-![extern drawio](https://user-images.githubusercontent.com/110447489/191324515-bc9c8c77-fe5a-40a0-ace0-83e8cf433fa2.png)
+**output :**  
+
+
+  ![extern drawio](https://user-images.githubusercontent.com/110447489/191324515-bc9c8c77-fe5a-40a0-ace0-83e8cf433fa2.png)
 
 
  
