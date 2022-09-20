@@ -1,8 +1,7 @@
 # Class
-class is user define data type. class have a two member 1st one is data and 2nd one is sub-routine(function & task).  
-A data contains variable which referred as class '**Properties**'and sub-routine have task/function which referred as class '**Method**'. functions and tasks that operate on data. Both properties and method are treated as **Members** of the class.  
+class is user define data type. class have a two member 1st contains variable which referred as class '**Properties**'and sub-routine have task/function which referred as class '**Method**'. functions and tasks that operate on data. Both properties and method are treated as **Members** of the class.  
 Class declaration does not occupy any memory, it only create a new data type.  
-we can define a class in system-verilog inside a program ,module,package,or outside of any of these.
+we can define a class in system-verilog inside a module or outside of module.
 
 **Class declaration syntax:-**  
 
@@ -29,7 +28,7 @@ we can define a class in system-verilog inside a program ,module,package,or outs
        endtask  
     endclass  
 
-From above code home is class and light ,fan, door is properties of class(home) and open_electricity is method of class.
+From above code home is class and light ,fan, switch is properties of class(home) and open_electricity is method of class.
   
 ## class handle & object:-
 
@@ -74,14 +73,14 @@ The above statement shows the declaration of variable h1 with the class home. In
 
 **class object :-**  
 
-A class defines a data type. An object is an instance of that class. An object is used by first declaring a variable of that class type  
+ An object is an instance of that class. An object is used by first declaring a variable of that class type  
 (that holds an object handle) and then creating an object of that class (using the new function) and assigning it to the variable.  
 
 **syntax**
 
 `h1=new();`
   
-The above statement will create an object and assign its handle to h1. We can create a object in either 2 step or 1 step also.  
+The above statement will create an object and assign to handle h1. We can create a object in either 2 step or 1 step also.  
  
 **for 2 step creation :-**  
 Step -1 declare handle -> home h1;  
@@ -92,7 +91,7 @@ step 1- handle and create object -> home h1 =new();
 
 **Class constructor :-**  
   
-The new() function is called as class constructor .On calling the new() it allocates the memory and returns the address to the class handle.contructing an object allocate the space in the memory needed to hold the properties of an object.  
+The new() function is called as class constructor .On calling the new() it allocates the memory and returns the address to the class handle. Contructing an object allocate the space in the memory needed to hold the properties of an object.  
 
 **syntax :-**  
            
@@ -170,7 +169,7 @@ On above code home is class .They have properties and method. then here create a
 
 ## this keyword :-  
 
-To refer to class properties or methods of the current class instance, this keyword is used. In simple terms, this keyword is a handle of the current class object. It shall be used only in non-static class methods .The this keyword resolves the ambiguity of a compiler when class properties and arguments passed to class methods are the same.  
+The this keyword resolves the ambiguity of a compiler when class properties and arguments passed to class methods are the same. In simple terms, this keyword is a handle of the current class object. It shall be used only in non-static class methods .  
 
 **syntax:-**  
 
@@ -204,14 +203,14 @@ To refer to class properties or methods of the current class instance, this keyw
      endmodule
 
 
-From above example we can see that,fan & light is  as well as child class properties but using of this keyword we access the child class properties. 
+From above example we can see that, fan & switch is class properties and argument of function is same and we assign fan to fan but using this keyword it is differentiate. 
 
 GitHub lab code  
 GitHub lab output 
 
 ## super keyword :-  
 
-The super keyword is used in a child or derived class to refer to class members of parent class.If the method of the parent class is overridden in the child class, then using the ‘super’ keyword parent class method can be accessed from the child class if both class members have the same name for class properties and methods.   
+The super keyword is used in a child or derived class to refer to class members of parent class. If the method of the parent class is overridden in the child class, then using the ‘super’ keyword parent class method can be accessed from the child class if both class members have the same name for class properties and methods.   
 
 **syntax :-**  
 
@@ -232,7 +231,7 @@ The super keyword is used in a child or derived class to refer to class members 
         string fan="ON";
         function void display();
          super.display;
-         $display(" that's why fan is %s " ,fan);
+         $write(" that's why fan is %s  \n" ,fan);
         endfunction 
        endclass
 
