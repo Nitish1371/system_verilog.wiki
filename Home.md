@@ -1,5 +1,5 @@
 # Class
-class is user define data type. class have a two member 1st contains variable which referred as class '**Properties**'and sub-routine have task/function which referred as class '**Method**'. functions and tasks that operate on data. Both properties and method are treated as **Members** of the class.  
+class is user define data type. class have a two member 1st contains variable which referred as class '**Properties**'and sub-routine have task/function which referred as class '**Method**'. Both properties and method are treated as **Members** of the class.  
 Class declaration does not occupy any memory, it only create a new data type.  
 we can define a class in system-verilog inside a module or outside of module.
 
@@ -83,7 +83,7 @@ The above statement shows the declaration of variable h1 with the class home. In
 
  An object is an instance of that class. An object is used by first declaring a variable of that class type  
 (that holds an object handle) and then creating an object of that class (using the new function) and assigning it to the variable.  
-
+In simple way if we create an object then we assign a memory for that handle of the class.
 **syntax**
 
 `h1=new();`
