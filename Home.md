@@ -66,7 +66,8 @@ The above statement shows the declaration of variable h1 with the class home. In
      endmodule
   
  
-**output :** 
+**output :**  
+In above code we create a handle h1 for class home and check it is null or not .On the below fig we can see that handle is null .
 
 ![handle drawio](https://user-images.githubusercontent.com/110447489/191431592-ea137dc8-5f18-4271-89ef-bd4970a69839.png)
 
@@ -120,6 +121,7 @@ step 1- handle and create object -> home h1 =new();
     endmodule  
 
 **output :**  
+ On below fig we can see that after create an object we assign a memory to class handle so it display object is not empty.
 
 ![n object drawio](https://user-images.githubusercontent.com/110447489/191432764-4106e304-4f50-4836-b933-addcaa2d7af7.png)
 
@@ -173,7 +175,7 @@ With the help of ' **.** ' to access class properties and method .Class properti
 On above code home is class .They have properties and method. then here create a handle h1 for class home and the create a object using new() function the access the class properties by h1.light and h1.fan and access the class method by h1.display   
 
 **output :**  
-
+In below fig we see that access the properties and give the value of light =1 and fan =1 it print the light is 1 and fan is also 1.
  
 ![class drawio](https://user-images.githubusercontent.com/110447489/191433313-d318ba0c-e28d-4fe5-9046-d13cdee6033e.png)
 
@@ -223,6 +225,7 @@ The this keyword resolves the ambiguity of a compiler when class properties and 
 From above example we can see that, fan & switch is class properties and argument of function is same and we assign fan to fan but using this keyword it is differentiate. 
 
 **output :**  
+In this code we mention the this keyword before the fan and switch then he print the value switch is ON and fan is also ON inside the class as well as outside the class.  
 
   
 ![this drawio](https://user-images.githubusercontent.com/110447489/191324233-30b9bf40-2a32-455d-b728-aa77b804a1e8.png)
@@ -232,6 +235,8 @@ GitHub lab code
 GitHub lab output 
 
 **what happned if do not use the this keyword:-**  
+
+If did not mention the this keyword before assigning the fan to fan or switch to switch then inside the method the it display the overwrite value of properties but outside the class it display the default or given value of properties.   
 
 **code snippet :**  
 
@@ -262,6 +267,7 @@ GitHub lab output
      endmodule
 
 **output :**  
+On the below fig we can see that if we did not mention the this keyword then it display inside method switch is ON that's why fan is ON but outside the class it display the switch is OFF that's why fan is OFF,
 
 ![without_this drawio](https://user-images.githubusercontent.com/110447489/191326084-86f844d7-5003-4802-97b2-83132adc6bbc.png)
 
@@ -302,7 +308,7 @@ The super keyword is used in a child or derived class to refer to class members 
      endmodule
 
 **output :**   
-
+On below fig we can see that it display the parent class method and child class method by using the child class handle so  it display the switch is ON that's why fan is also ON and it display the single line because here use the $write .
 
 ![super drawio](https://user-images.githubusercontent.com/110447489/191433547-bc0ce3ef-8169-48ea-8002-60426fc2c051.png)
 
@@ -350,6 +356,7 @@ An extern keyword is used for method declaration and a class name with a scope r
        endmodule 
 
 **output :**  
+Here class method is define the outside the class but after access it by using class handle it display the switch is OFF that's why fan is also OFF.
 
 
   
