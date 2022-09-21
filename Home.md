@@ -10,7 +10,7 @@ we can define a class in system-verilog inside a module or outside of module.
        // Here : define class method (task and function)    
     endclass     
 
-**snippet**  
+**code snippet**  
 
 
     class home;    //define class  
@@ -30,11 +30,7 @@ we can define a class in system-verilog inside a module or outside of module.
 
 From above code home is class and light ,fan, switch is properties of class(home) and open_electricity is method of class.  
 
-
-  
-## class handle & object:-
-
-**Class Instance / handle:-**  
+### Class Instance / handle
   
 As we know the class is a data type, Declaring class type variable is similar to declaring other variables.  
 A class variable such as h1 below is only a name by which that object is know. it can hold the handle to an object of class home, but until assigned with class constructor (new function) it is always null . At this point, the class object does not exist yet 
@@ -45,7 +41,7 @@ A class variable such as h1 below is only a name by which that object is know. i
 
 The above statement shows the declaration of variable h1 with the class home. In other words, variable h1 can contain a handle to an instance of the class home.  
 
- **snippet**  
+ **code snippet**  
    
      class home;    //define class
    
@@ -79,7 +75,7 @@ The above statement shows the declaration of variable h1 with the class home. In
 ![handle drawio](https://user-images.githubusercontent.com/110447489/191323684-3f4d5f39-6e25-4b14-a908-a4835c7eb5d1.png)
   
 
-**class object :-**  
+### class object 
 
  An object is an instance of that class. An object is used by first declaring a variable of that class type  
 (that holds an object handle) and then creating an object of that class (using the new function) and assigning it to the variable.  
@@ -95,18 +91,9 @@ Step -1 declare handle -> home h1;
 Step -2 create object -> h1= new();   
 
 **for 1 step creation :-**  
-step 1- handle and create object -> home h1 =new(); 
+step 1- handle and create object -> home h1 =new();  
 
-**Class constructor :-**  
-  
-The new() function is called as class constructor .On calling the new() it allocates the memory and returns the address to the class handle. Contructing an object allocate the space in the memory needed to hold the properties of an object.  
-
-**syntax :-**  
-           
-`<class_handle_name> = new();`
-
- 
-**snippet**  
+** code snippet**  
  
       class home;    //define class
   
@@ -126,10 +113,10 @@ The new() function is called as class constructor .On calling the new() it alloc
     home h1;
     initial begin
       h1=new();
-        if (h1==null)
+       if (h1==null)
         $display("object is empty");
         else
-          $display("object is not empty");
+         $display("object is not empty");
       end
     endmodule  
 
@@ -137,6 +124,15 @@ The new() function is called as class constructor .On calling the new() it alloc
 
 
 ![object drawio](https://user-images.githubusercontent.com/110447489/191323861-3242c6ba-67d4-4191-9920-95e71cd68c9d.png)
+
+### Class constructor :   
+  
+The new() function is called as class constructor .On calling the new() it allocates the memory and returns the address to the class handle. Contructing an object allocate the space in the memory needed to hold the properties of an object.  
+
+**syntax :-**  
+           
+`<class_handle_name> = new();
+
 
 **Accessing class properties and methods :-**  
 
@@ -146,7 +142,7 @@ With the help of ' **.** ' to access class properties and method .Class properti
 
      home_1.open_electricity    //access the class method  
 
-**snippet:-**  
+** code snippet:-**  
 
      class home;   //define class
   
@@ -186,7 +182,7 @@ On above code home is class .They have properties and method. then here create a
 
   
 
-## this keyword :-  
+### this keyword :-  
 
 The this keyword resolves the ambiguity of a compiler when class properties and arguments passed to class methods are the same. In simple terms, this keyword is a handle of the current class object. It shall be used only in non-static class methods .  
 
@@ -194,7 +190,7 @@ The this keyword resolves the ambiguity of a compiler when class properties and 
 
      this.<base_class_member>;      // It has to be used in derived class  
 
-**snnipet :-**  
+** code snnipet :-**  
 
 
      class base_class;
@@ -235,7 +231,7 @@ GitHub lab output
 
 **what happned if do not use the this keyword:-**  
 
-**snippet :**  
+**code snippet :**  
 
        class base_class;      //define class
   
@@ -275,7 +271,7 @@ The super keyword is used in a child or derived class to refer to class members 
 
      super.<base_class_member>;      // It has to be used in derived class
  
-**snippet**  
+** code snippet**  
 
        class base_class;
         string fan,switch;
@@ -329,7 +325,7 @@ An extern keyword is used for method declaration and a class name with a scope r
      task <class_name>::<task_name>;
       
 
-**snippet :-**  
+**code snippet :-**  
 
        class home;
         string switch;
