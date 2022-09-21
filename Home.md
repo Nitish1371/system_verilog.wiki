@@ -64,8 +64,7 @@ The above statement shows the declaration of variable h1 with the class home. In
         $display("object is not empty");
       end
      endmodule
- 
- On above snippet code h1 is handle of class home and check it this handle is empty or not.  
+  
  
 **output :** 
 
@@ -93,7 +92,7 @@ Step -2 create object -> h1= new();
 **for 1 step creation :-**  
 step 1- handle and create object -> home h1 =new();  
 
-** code snippet**  
+**code snippet**  
  
       class home;    //define class
   
@@ -122,7 +121,7 @@ step 1- handle and create object -> home h1 =new();
 
 **output :**  
 
-![object drawio](https://user-images.githubusercontent.com/110447489/191432764-4106e304-4f50-4836-b933-addcaa2d7af7.png)
+![n object drawio](https://user-images.githubusercontent.com/110447489/191432764-4106e304-4f50-4836-b933-addcaa2d7af7.png)
 
 
 
